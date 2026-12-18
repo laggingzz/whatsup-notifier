@@ -1,0 +1,6 @@
+{
+  "name": "WhatsUp Notifier",
+  "description": "Offline-only WhatsApp contact and group priority alarm with continuous text-to-speech alerts, lock-screen takeover, and zero data upload.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

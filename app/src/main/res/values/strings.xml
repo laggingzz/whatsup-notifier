@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">WhatsUp Notifier</string>
+    <string name="notification_listener_label">WhatsUp Notifier Listener</string>
+    <string name="channel_monitor_name">Background Monitor</string>
+    <string name="channel_monitor_desc">Keeps WhatsApp priority alert listener reliable in the background</string>
+    <string name="channel_alarm_name">Priority WhatsApp Alarm</string>
+    <string name="channel_alarm_desc">Urgent full-screen alarm and spoken notifications for selected contacts and groups</string>
+    <string name="turn_off_alarm">Turn Off Alarm</string>
+    <string name="mute_tts">Stop Speaking</string>
+    <string name="accessibility_service_label">WhatsUp Notifier Direct Control</string>
+    <string name="accessibility_service_desc">Offline-only WhatsApp monitor. Reads only WhatsApp and WhatsApp Business screens and notifications to detect incoming messages from your chosen contacts or groups, capture WhatsApp chat names without reading Phone Contacts, and trigger loud alarms and Read Aloud alerts. Zero data ever leaves your device.</string>
+</resources>
